@@ -33,3 +33,6 @@ if __name__ == "__main__":
         print("Pas de configuration valide optimale trouvée.")
 
 
+        print("premier commit de dioulde")
+
+
